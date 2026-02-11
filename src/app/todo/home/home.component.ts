@@ -3,7 +3,7 @@ import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { TodoService } from '../todo.service';
 import { Todo } from '../../models/todo.model';
 import { FormsModule } from '@angular/forms';
-import {Router} from '@angular/router';
+import { Router } from '@angular/router';
 
 declare var bootstrap: any;
 

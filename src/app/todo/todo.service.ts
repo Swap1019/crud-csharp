@@ -2,7 +2,6 @@ import { Injectable } from '@angular/core';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Todo } from '../models/todo.model';
-import { TokenStorage } from '../auth/token.storage';
 import { environment } from '../../environments/environment';
 
 @Injectable({ providedIn: 'root' })
