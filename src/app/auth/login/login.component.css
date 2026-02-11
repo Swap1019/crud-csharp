@@ -1,0 +1,27 @@
+:host {
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;        /* vertical center */
+  height: 100vh;              /* full screen height */
+}
+.container {
+width: 350px;
+background: #1e1e1e;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+h2 { text-align: center; margin-bottom: 20px; color: white; }
+form { display: flex; flex-direction: column; }
+label { margin-bottom: 5px; color: #ccc; font-size: 0.9rem; }
+input {
+padding: 10px; margin-bottom: 15px;
+border: none; border-radius: 5px;
+background: #2a2a2a; color: #fff;
+}
+input:focus { outline: 2px solid #6200ee; }
+button {
+padding: 12px; border: none; border-radius: 5px;
+background: #6200ee; color: #fff; cursor: pointer;
+}
+button:hover { background: #4500b5; }

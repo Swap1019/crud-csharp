@@ -1,0 +1,17 @@
+<div class="container">
+  <h2>Login</h2>
+  <form (ngSubmit)="onSubmit()">
+    <label for="username">Username</label>
+    <input type="text" id="username" name="username" [(ngModel)]="username" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" [(ngModel)]="password" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <p class="signup-text text-light-emphasis">
+    Don't have an account? 
+    <a routerLink="/auth/register" class="signup-link">Create Account</a>
+  </p>
+</div>
